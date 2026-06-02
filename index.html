@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>portfolio stofer</title>
+        <link rel="stylesheet" href="style.css">
+        <style>
+            img {
+                width: 250px;
+                height: 250px;
+                border-radius: 50%;
+                object-fit: cover;
+                margin-top: 20px;
+                box-shadow: 0px 4px 10px gray;
+            }
+            body {
+                background-color: #e0f2f3;
+                font-family: arial,sans-serif;
+                max-width: 800px;
+                margin: auto;
+            }
+            h1 {
+                color: darkblue;
+            }
+            .btn {
+                display: inline-block;
+                width: 180px;
+                padding: 12px;
+                margin: 8px;
+                background-color: #2563eb;
+                color: white;
+                text-decoration: none;
+                border-radius: 25px;
+                font-weight: bold;
+                text-align: center;
+                transition: 0.3s;
+            
+            }
+            .btn:hover {
+                background-color: #1d4ed8;
+                transform: scale(1.05);
+            }
+            ul {
+                list-style-position: inside;
+                padding: 0;
+            }
+            ul {
+                list-style:none;
+                padding: 0;
+            }
+            .kontak {
+                text-align: center;
+            }
+            hr {
+                border: none;
+                height: 2px;
+                background-color: gray;
+            }
+            img:hover {
+                transform: scale(1.05);
+            }
+            h1 {
+                color: darkblue;
+                font-size: 45px;
+            }
+            nav {
+                background-color: #2563eb;
+                padding: 15px;
+                border-radius: 15px;
+                margin-top: 20px;
+                text-align: center;
+            }
+            nav a {
+                color: white;
+                text-decoration: none;
+                margin: 15px;
+                font-weight: bold;
+            }
+            nav a:hover {
+                color: yellow;
+            }
+            html {
+                scroll-behavior: smooth;
+            }
+            .card {
+                background-color: white;
+                padding: 30px;
+                margin-top: 20px;
+                border-radius: 20px;
+                box-shadow: 0px 4px 15px gray;
+                transition: 0.3s;
+            }
+            .dark {
+                background-color: #0f172a;
+                color: white;
+            }
+            .dark h1,
+            .dark h2,
+            .dark h3,
+            .dark p,
+            .dark li {
+                color: white;
+            }
+            .dark nav {
+                background-color: #1d4ed8;
+            }
+            .dark .project-card {
+                background-color: #334155;
+            }
+            .dark .project-card h3 {
+                color: #60a5fa;
+            }
+            .dark button {
+                background-color: #2563eb;
+                color: white;
+            }
+            .dark hr {
+                background-color: white;
+            }
+            .dark a {
+                color: white;
+            }
+            .project-card {
+                background-color: #f8fafc;
+                padding: 20px;
+                border-radius: 15px;
+                margin-top: 15px;
+                box-shadow: 0px 2px 8px gray;
+                transition: 0.3s;
+            }
+            .project-card:hover {
+                transform: translateY(-5px);   
+            }
+            .project-card h3 {
+                color: #2563eb;
+            }
+            .dark .card {
+                background-color: #1e293b;
+            }
+        </style> 
+    </head>
+    <body>
+        <div class="card">
+        <nav>
+            <button onclick="darkmode()"id="darkBtn">Dark Mode</button>
+            <a href="#home">Beranda</a>
+            <a href="#hobi">Hobi</a>
+            <a href="#skill">Skill</a>
+            <a href="#proyek">Proyek</a>
+            <a href="#kontak">Kontak</a>
+        </nav>
+        <img src="foto.jpeg" alt="Foto Stofer">
+        <p><strong>Web Developer Pemula</strong></p>
+        <h1 id="home">Hallo, Saya Stofer</h1>
+        <p>Saya adalah siswa yang sedang belajar HTML dan CSS. Saya tertarik pada dunia web development dan terus mengembangkan kemampuan saya membuat website.</p>
+        <h2 id="hobi">Hobi Saya</h2>
+        <ul>
+            <li>Sepak Bola/futsal</li>
+            <li>Belajar coding</li>
+            <li>Begadang</li>
+        </ul>
+        <h2 id="skill">Skill</h2>
+        <ul>
+            <li>HTML Dasar</li>
+            <li>CSS Dasar</li>
+            <li>Microsoft Word</li>
+        </ul>
+        <h3>HTML</h3>
+        <progress value="80" max="100"></progress>
+        <h3>CSS</h3>
+        <progress value="70" max="100"></progress>
+        <h3>JavaScript</h3>
+        <progress value="30" max="100"></progress>
+        <h2 id="target">Target Saya</h2>
+        <p>Target saya adalah menjadi seorang web developer yang mampu membuat website yang menarik, responsif dan bermanfaat bagi banyak orang.</p>
+        <h2 id="proyek">Proyek Saya</h2>
+        <div class="project-card">
+            <h3>Portfolio Pribadi</h3>
+            <p>Website pertama saya yang di buat menggunakan HTML dan CSS.</p>
+        </div>
+        <div class="project-card">
+            <h3>Belajar Navbar</h3>
+            <p>Membuat menu Navigasi yang dapat berpindah ke setiap bagian website</p>
+        </div>
+        <div class="project-card">
+            <h3>Dark Mode</h3>
+            <p>Menambahkan fitur mode gelap menggunakan JavaScript.</p>
+        </div>
+        <div class="project-card">
+            <h3>Tanggal Otomatis</h3>
+            <p>Menampilkan tanggal secara otomatis menggunakan JavaScript</p>
+        </div>
+        <h2>Motivasi</h2>
+        <p>"Kesuksesan tidak datang secara instan. Dengan belajar, berusaha, dan tidak mudah menyerah. Setiap kode hari ini adalah langkah kecil membawa kita lebih dekat kepada tujuan di masa depan."</p>
+        <h2 id="kontak">Kontak</h2>
+        <p>
+            <a class="btn"
+            href="https://instagram.com/stof3_r" target="_blank">
+               ©instagram
+            </a>
+        </p>
+        <p>
+            <a class="btn"
+            href="https://wa.me/6283138467060" target="_blank">
+                WhatsApp
+            </a>
+        </p>
+        <hr>
+        <p id="tanggal"></p>
+    <footer>
+    <p>© 2026 Stofer. All Rights Reserved.</p>
+    </footer>
+</div>
+<script>
+    function darkmode() {
+        document.body.classList.toggle("dark");
+        let tombol =document.getElementById("darkBtn");
+        if (document.body.classList.contains("dark")) {
+            tombol.innerHTML="Light Mode";
+        } else {
+            tombol.innerHTML = "Dark Mode";
+        }
+        }
+    document.getElementById("tanggal").innerHTML ="Hari ini:" + new Date().toLocaleDateString();
+    alert("Selamat Datang di Portfolio Stofer!");
+</script>
+    </body>
+</html>
